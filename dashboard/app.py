@@ -9,7 +9,7 @@ st.set_page_config(
     layout="wide"
 )
 
-API_URL = "http://127.0.0.1:5000/predict"
+API_URL = "https://financial-fraud-detection-api-4ciw.onrender.com/predict"
 
 st.title("Intelligent Financial Fraud Detection System")
 
