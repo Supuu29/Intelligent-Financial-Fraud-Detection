@@ -1,0 +1,11 @@
+FINANCIAL FRAUD DETECTION - EDA REPORT
+=============================================
+
+total_transactions: 284807
+fraud_transactions: 492
+genuine_transactions: 284315
+fraud_percentage: 0.17
+missing_values: 0
+duplicate_records: 1081
+average_fraud_amount: 122.21
+average_genuine_amount: 88.29
